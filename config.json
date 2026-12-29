@@ -1,0 +1,26 @@
+{
+  "laz_file": "test_point_clouds/20261210-1956-00.PIVOX.ROOF.laz",
+  "ref_csv": "2026-12-10_SUB-10cm-reflector-coordinates.csv",
+  "num_targets": 4,
+  "match_mode": "hybrid",
+  "verbose": false,
+  "print_candidate_diagnostics": true,
+  "detection": {
+    "intensity_percentile": 99.999,
+    "dbscan_eps_m": 0.15,
+    "dbscan_min_samples": 3,
+    "min_cluster_points": 50,
+    "max_cluster_points": 250,
+    "min_xy_extent_m": 0.01,
+    "max_xy_extent_m": 0.30,
+    "min_z_extent_m": 0.01,
+    "max_z_extent_m": 0.40,
+    "max_range_m": 60.0,
+    "use_ground_clearance_filter": false
+  },
+  "registration": {
+    "max_match_rmse_m": 0.50,
+    "max_control_residual_m": 0.50,
+    "outlier_threshold_m": 0.50
+  }
+}
